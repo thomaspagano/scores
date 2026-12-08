@@ -103,7 +103,7 @@ def rank_histogram(
             ``prob_threshold_dim``. Only one of ``reduce_dims`` and ``preserve_dims`` can be supplied.
             The default behaviour if neither are supplied is to reduce all dims.
         weights: Optionally provide an array for weighting contributions to the rank histogram
-        calculations (e.g. by latitude).
+            calculations (e.g. by latitude).
 
     Returns:
         xarray of rank histogram values, including the dimension 'rank'.
